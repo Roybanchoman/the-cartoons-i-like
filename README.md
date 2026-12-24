@@ -1,16 +1,17 @@
 # The Cartoons I Like
 
-A playful, responsive cartoon-showcase website. It is a fan-made catalogue, not a streaming service.
+A dark, editorial-style animation archive with black, electric blue and red styling.
 
 ## Features
-- Browse a starter catalogue across Nickelodeon, Cartoon Network, KidsCo, Disney and other animation.
-- Search and filter by channel, era and genre.
-- Favourite shows (saved in the visitor's browser).
-- Random cartoon picker, animated details pop-up and playful sound effects.
-- Official-clips search links rather than hosting copyrighted episodes or reproducing studio artwork.
+- 32 animated shows spanning comedy, action, adventure, fantasy, sci-fi and superhero series.
+- Search, network, genre and era filters.
+- Saved titles stored locally in the visitor's browser.
+- Show detail panels and links to find official clips.
+- Built-in arcade with Pong and a falling-block puzzle.
+- Responsive layout and keyboard/touch game controls.
 
 ## Run
-Open index.html in a browser. No build step or API key is required.
+Open `index.html` in a browser. No build step or API key is required.
 
-## Notes
-The catalogue is a starter selection and can be expanded. Show titles and related trademarks belong to their respective owners. The custom artwork is made from gradients and emoji, not copied promotional images.
+## Rights
+Unofficial fan project. Show names and trademarks belong to their respective owners. The artwork uses original CSS graphics and typography rather than copied studio posters. The site links to search results for official clips and does not host copyrighted episodes.
