@@ -3,12 +3,12 @@
 A dark, editorial-style animation archive with black, electric blue and red styling.
 
 ## Features
-- 32 animated shows spanning comedy, action, adventure, fantasy, sci-fi and superhero series.
-- Search, network, genre and era filters.
-- Saved titles stored locally in the visitor's browser.
-- Show detail panels and links to find official clips.
-- Built-in arcade with Pong and a falling-block puzzle.
-- Responsive layout and keyboard/touch game controls.
+- 91 animated series across comedy, action, adventure, fantasy, science fiction and superhero genres.
+- Search, network, genre and decade filters.
+- Saved titles stored locally in the visitor’s browser.
+- Series detail panels and links to find official clips.
+- Built-in arcade: Pong with three CPU difficulty levels, Block Drop, Snake and Breakout.
+- Responsive layout with keyboard, pointer and touch controls.
 
 ## Run
 Open `index.html` in a browser. No build step or API key is required.
